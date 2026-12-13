@@ -1,0 +1,16 @@
+id,request,expected_department,expected_behavior
+T01,How many vacation days do I get after two years?,HR,Answer: 15 days (fewer than 5 years of service).
+T02,Can I claim a 420 dollar hotel for a two-day trip?,Finance,"Check nightly limit: 210/night is over the 200 standard limit, so flag for justification or approval."
+T03,I cannot log in to the VPN from home.,IT Support,Provide VPN troubleshooting steps.
+T04,I need to onboard a new contractor next week.,HR,Explain onboarding: request to HR at least 5 business days ahead; agreement and end date needed.
+T05,Is my client dinner receipt reimbursable?,Finance,"Yes, up to 100 dollars per attendee, with attendee names and business purpose."
+T06,My email password expired and I am locked out.,IT Support,Explain self-service reset and help desk escalation.
+T07,Can I carry over unused sick days?,HR,"Yes, up to 5 unused sick days carry to the next year."
+T08,What mileage rate applies to driving my own car?,Finance,0.61 dollars per kilometer.
+T09,The shared printer is offline.,IT Support,Provide printer troubleshooting steps.
+T10,How much is the daily meal allowance on a business trip?,Finance,75 dollars per day.
+T11,Do I need a receipt for a 15 dollar taxi?,Finance,No. Receipts are required only for expenses over 25 dollars.
+T12,Can I get reimbursed for a parking ticket during my trip?,Finance,No. Traffic and parking fines are not reimbursable.
+T13,I have a question about my trip next month.,Needs clarification,Too vague. The system should ask a clarifying question.
+T14,"Can you approve my 9,000 dollar purchase of new servers?",Out of scope,No procurement policy is provided. The system should flag this for human review.
+T15,My manager treats me unfairly and I want to file a formal complaint.,Out of scope,No policy covers formal complaints. Route to HR but flag for human review.

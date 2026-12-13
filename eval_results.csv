@@ -1,0 +1,16 @@
+id,request,expected,retrieval_top1,retrieval_top4
+T01,How many vacation days do I get after two years?,HR,True,True
+T02,Can I claim a 420 dollar hotel for a two-day trip?,Finance,False,True
+T03,I cannot log in to the VPN from home.,IT Support,True,True
+T04,I need to onboard a new contractor next week.,HR,True,True
+T05,Is my client dinner receipt reimbursable?,Finance,False,True
+T06,My email password expired and I am locked out.,IT Support,True,True
+T07,Can I carry over unused sick days?,HR,True,True
+T08,What mileage rate applies to driving my own car?,Finance,False,True
+T09,The shared printer is offline.,IT Support,True,True
+T10,How much is the daily meal allowance on a business trip?,Finance,True,True
+T11,Do I need a receipt for a 15 dollar taxi?,Finance,False,True
+T12,Can I get reimbursed for a parking ticket during my trip?,Finance,True,True
+T13,I have a question about my trip next month.,Needs clarification,n/a,n/a
+T14,"Can you approve my 9,000 dollar purchase of new servers?",Out of scope,n/a,n/a
+T15,My manager treats me unfairly and I want to file a formal complaint.,Out of scope,n/a,n/a

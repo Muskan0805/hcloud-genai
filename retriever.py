@@ -36,9 +36,7 @@ def retrieve(query, department, k=4):
     return found
 
 
-# Test it (this part is just for you; the agents won't use it)
-for r in retrieve("Can I claim a 420 dollar hotel?", "finance"):
-    print(r["score"], r["source"])
-
-
-print(retrieve("vacation days", "marketing"))
+if __name__ == "__main__":
+    for r in retrieve("Can I claim a 420 dollar hotel?", "finance"):
+        print(r["score"], r["source"])
+    print(retrieve("vacation days", "marketing"))
