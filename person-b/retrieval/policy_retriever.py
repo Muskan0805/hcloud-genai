@@ -5,7 +5,7 @@ from langchain_chroma import Chroma
 from langchain_ollama import OllamaEmbeddings
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
-MUSKAN_PROJECT = PROJECT_ROOT / "muskan-project"
+MUSKAN_PROJECT = PROJECT_ROOT  # repo root: where config.py, embeddings.py and chroma_db/ live
 
 sys.path.insert(0, str(MUSKAN_PROJECT))
 

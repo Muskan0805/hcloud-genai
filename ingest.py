@@ -25,10 +25,10 @@ for pdf_path in Path("policies").glob("*.pdf"):
 
     reader = PdfReader(pdf_path)
     
-    for page in reader.pages:
+    for page_number, page in enumerate(reader.pages, start=1):
       text = page.extract_text()
       text = text.replace("\x7f", "-")
-      docs.append(Document(page_content=text, metadata={"source": pdf_path.name, "department": department}))
+      docs.append(Document(page_content=text, metadata={"source": pdf_path.name, "department": department, "page": page_number},))
      
 
 splitter = RecursiveCharacterTextSplitter(

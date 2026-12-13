@@ -1,3 +1,4 @@
+import config
 from langchain_ollama import ChatOllama
 from graph.schemas import SupervisorDecision
 
@@ -67,7 +68,8 @@ Return a decision following the SupervisorDecision schema.
 
 def create_supervisor():
     llm = ChatOllama(
-        model="qwen2.5:1.5b",
+        model=config.GEN_MODEL,          # one place to choose the model (config.py)
+        base_url=config.OLLAMA_URL,      # the EC2 server, not localhost
         temperature=0,
         client_kwargs={"timeout": 120.0}
     )

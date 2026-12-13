@@ -1,3 +1,4 @@
+import config
 from langchain_ollama import ChatOllama
 from retrieval.policy_retriever import retrieve_policy
 
@@ -73,7 +74,8 @@ INSTRUCTIONS:
 
 def create_finance_agent():
     return ChatOllama(
-        model="qwen2.5:1.5b",
+        model=config.GEN_MODEL,          # one place to choose the model (config.py)
+        base_url=config.OLLAMA_URL,      # the EC2 server, not localhost
         temperature=0,
         client_kwargs={"timeout": 120.0},
     )

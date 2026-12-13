@@ -160,7 +160,7 @@ if state:
     report = state.get("final_report")
     if isinstance(report, str) and report.strip():
         st.markdown("#### Report")
-        st.markdown(report)
+        st.markdown(report.replace("\n", "  \n"))   # keep the agents' line breaks
     elif isinstance(report, dict):
         rec = report.get("recommendation") or report.get("answer") or report.get("summary")
         if rec:
